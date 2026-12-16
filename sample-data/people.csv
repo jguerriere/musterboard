@@ -1,0 +1,10 @@
+first_name,last_name,email,mobile_phone,department_code,member_type,is_student,is_instructor
+Avery,Example,avery.example@example.org,555-0101,NHFD,firefighter,true,false
+Jordan,Sample,jordan.sample@example.org,555-0102,PVFD,firefighter,true,false
+Riley,Testcase,riley.testcase@example.org,555-0103,MRFD,EMS,true,false
+Casey,Placeholder,casey.placeholder@example.org,555-0104,CBFD,cadet,true,false
+Morgan,Demo,morgan.demo@example.org,555-0105,LKFD,fire police,true,false
+Taylor,Fictional,taylor.fictional@example.org,555-0106,EXPD,police,true,false
+Quinn,Madeup,quinn.madeup@example.org,555-0107,NHFD,firefighter,false,true
+Drew,Notreal,drew.notreal@example.org,555-0108,PVFD,firefighter,false,true
+Skyler,Invented,skyler.invented@example.org,555-0109,ORVA,EMS,true,true

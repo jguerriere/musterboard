@@ -1,0 +1,8 @@
+name,type,address,city,state,zip
+Example County Training Center,academy,100 Training Center Way,Centerville,ZZ,00001
+North Harbor Firehouse 1,firehouse,12 Harbor Rd,North Harbor,ZZ,00002
+Pine Valley Firehouse,firehouse,4 Valley Ln,Pine Valley,ZZ,00003
+Mill River Firehouse,firehouse,88 Mill St,Mill River,ZZ,00004
+Online,online,,,,
+Virtual Classroom,virtual,,,,
+Self-Paced,self-paced,,,,

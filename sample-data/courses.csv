@@ -1,0 +1,10 @@
+code,name,category,version_label,total_hours,certification,issuer_type
+FF1,Firefighter I,Academy,2027,180,Firefighter I,state
+FF2,Firefighter II,Academy,2027,60,Firefighter II,state
+BEF,Basic Exterior Firefighter,Firehouse,2027,45,Basic Exterior Firefighter,local
+HMO,Hazardous Materials Operations,Firehouse,2026,24,HazMat Operations,state
+PO,Pump Operator,Field,2027,36,Pump Operator,local
+EVOC,Emergency Vehicle Operations,Field,2026,16,EVOC,local
+FSI1,Fire Service Instructor I,Instructor Training,2027,40,Fire Service Instructor I,national
+NG,Natural Gas Emergencies,Firehouse,2025,3,Natural Gas Emergencies,local
+LPG,LP Gas Emergencies,Firehouse,2025,3,LP Gas Emergencies,local

@@ -1,0 +1,13 @@
+code,name,session_type,duration_hours,has_test,passing_score,instructor_pay_credits,course_code,sequence
+FF1-01,FF1: Orientation and Safety,Academy,3,false,,1,FF1,1
+FF1-02,FF1: Personal Protective Equipment,Academy,3,false,,1,FF1,2
+FF1-03,FF1: Ladders,Field,4,false,,1.5,FF1,3
+FF1-04,FF1: Hose Lines,Field,4,false,,1.5,FF1,4
+FF1-FX,FF1: Final Exam,Academy,3,true,70,1,FF1,5
+FF2-01,FF2: Fire Behavior,Academy,3,false,,1,FF2,1
+FF2-FX,FF2: Final Exam,Academy,3,true,70,1,FF2,2
+BEF-01,BEF: Exterior Operations,Firehouse,3,false,,1,BEF,1
+PO-01,Pump Operator: Hydraulics,Academy,3,true,75,1,PO,1
+PO-02,Pump Operator: Pump Test,Field,4,false,,2,PO,2
+NG-01,Natural Gas Emergencies,Firehouse,3,false,,1,NG,1
+LPG-01,LP Gas Emergencies,Firehouse,3,false,,1,LPG,1

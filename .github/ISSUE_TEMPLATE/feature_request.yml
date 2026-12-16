@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest a new capability or a change to a requirement
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the situation at your academy or in your workflow.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+    validations:
+      required: true
+  - type: input
+    id: requirement
+    attributes:
+      label: Related requirement IDs
+      description: For example REG-03 or MOB-05, if any. See docs/prd.md.
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role
+      options:
+        - Academy staff
+        - Instructor
+        - Department training officer
+        - Student or member
+        - Developer or designer
+        - Other
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've considered

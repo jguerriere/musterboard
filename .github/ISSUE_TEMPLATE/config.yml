@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/jguerriere/musterboard/discussions
+    about: Ask questions, share how your academy works, and discuss ideas.
+  - name: Report a security vulnerability
+    url: https://github.com/jguerriere/musterboard/security/advisories/new
+    about: Please report security issues privately.

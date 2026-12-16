@@ -1,0 +1,9 @@
+code,name,type,district,is_private
+NHFD,North Harbor Fire Department,fire department,North Harbor,false
+PVFD,Pine Valley Fire Department,fire department,Pine Valley,false
+MRFD,Mill River Fire Department,fire department,Mill River,false
+CBFD,Cedar Bluff Fire Department,fire department,Cedar Bluff,false
+LKFD,Lakeview Fire Department,fire department,Lakeview,false
+ORVA,Oak Ridge Volunteer Ambulance,EMS agency,Oak Ridge,false
+EXPD,Example County Police Recruits,police,Example County,false
+GPPI,Grand Point Power Industrial Brigade,private organization,Grand Point,true

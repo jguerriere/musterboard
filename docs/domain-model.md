@@ -8,7 +8,8 @@ This is the Musterboard data model at a glance. Field-level detail is in the [PR
 - A **Course Offering** is one cohort running one version. It has **Meetings** (scheduled class meetings) and **Enrollments**.
 - **Attendance** is recorded per enrollment per meeting. When the completion rule is met, the person earns the version's **Certifications**.
 - **Instructors** are people with **Qualifications** (per session or course and role) and **Availability**. **Instructor Assignments** put them on meetings in a **Role Designation**.
-- **Departments** host firehouse classes, approve member enrollments, and see their members' records.
+- **Departments** host firehouse classes, sponsor private classes (choosing who attends), optionally approve member enrollments, and see their members' records.
+- Completion is tracked **per meeting**: a student can make up a missed meeting in another offering, at another location or later.
 
 ## Entity relationship diagram
 
@@ -38,6 +39,9 @@ erDiagram
     PERSON ||--o{ INSTRUCTOR_QUALIFICATION : holds
     SESSION ||--o{ INSTRUCTOR_QUALIFICATION : "for"
     PERSON ||--o{ INSTRUCTOR_CREDENTIAL : holds
+    CREDENTIAL_TYPE ||--o{ INSTRUCTOR_CREDENTIAL : "of type"
+    COURSE ||--o{ INSTRUCTOR_QUALIFICATION : "approved for"
+    DEPARTMENT ||--o{ COURSE_OFFERING : sponsors
     PERSON ||--o{ AVAILABILITY : declares
     PERSON }o--o| DEPARTMENT : "member of"
     PERSON ||--o| USER_ACCOUNT : "signs in as"
@@ -54,7 +58,7 @@ Many academy systems share the same shape: one table of courses, a table of sess
 - **No course versions.** Each new edition of a course is a separate course record, so a program's history is spread over many records.
 - **No cohort.** The roster is per meeting, so "who took Firefighter I together" has to be inferred.
 - **Rules in notes.** Prerequisite details, approvals and pay rules sit in free-text comments.
-- **Shifts instead of times.** Meetings are scheduled by AM, PM or Night shift.
+- **Shifts instead of times.** Meetings are scheduled by AM, PM or Night shift. Some academies want to keep this (shift-first mode), with a default clock time per shift.
 - **Payroll on the calendar.** Non-teaching staff time is entered as fake "sessions".
 - **Sparse contact data.** Very few students have email or phone numbers on file.
 
@@ -71,6 +75,9 @@ Many academy systems share the same shape: one table of courses, a table of sess
 | Instructor-session qualification | Instructor Qualification |
 | Designation codes | Role Designation (legacy codes inactive) |
 | "Reciprocity" courses | Earned Certification (source "reciprocity") |
+| "After arrival" flag on a class | Meeting cancelled after arrival (partial pay) |
+| Per-session instructor lists | Course-level Instructor Qualification plus session exceptions (grouped by a reviewed mapping) |
+| College credit fields | Course Version college credit |
 | Payroll "sessions" | Staff Time Entry |
 
 See the [migration guide](migration.md) for the process.

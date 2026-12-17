@@ -76,13 +76,13 @@ Why web, not native: one codebase, no app-store review, instant updates, and the
 | MOB-02 | MUST | Touch targets at least 44 by 44 CSS px on mobile-first screens and never below 24 by 24 CSS px anywhere (WCAG 2.2 SC 2.5.8). |
 | MOB-03 | MUST | Phone navigation uses a bottom tab bar of at most 5 items for the role's main tasks; desktop uses a left sidebar. Same routes on both. |
 | MOB-04 | MUST | Phone forms are single-column with labels above fields, the right input types and keyboards, autocomplete attributes, and native date and time pickers. |
-| MOB-05 | MUST | Attendance: one row per student with a large Present / Absent / Late toggle, "Mark all present" then exceptions, search within the roster, and a sticky Save bar that does not cover content (WCAG 2.2 SC 2.4.11). |
-| MOB-06 | MUST | Offline attendance and scores: entries are saved on the device (IndexedDB) and sent when the connection returns. The screen shows "Saved on this phone, not yet sent" until the server confirms. Conflicts are flagged for the office, never silently overwritten. |
-| MOB-07 | SHOULD | Today's classes and rosters are cached for offline viewing. |
+| MOB-05 | MUST when instructor attendance is on | Attendance: one row per student with a large Present / Absent / Late toggle, "Mark all present" then exceptions, search within the roster, and a sticky Save bar that does not cover content (WCAG 2.2 SC 2.4.11). |
+| MOB-06 | SHOULD when instructor attendance is on (not needed by the pilot academy) | Offline attendance and scores: entries are saved on the device (IndexedDB) and sent when the connection returns. The screen shows "Saved on this phone, not yet sent" until the server confirms. Conflicts are flagged for the office, never silently overwritten. |
+| MOB-07 | LATER | Today's classes and rosters are cached for offline viewing. |
 | MOB-08 | MUST | Every drag action (staffing board, calendar) has a tap or button alternative (WCAG 2.2 SC 2.5.7). |
 | MOB-09 | MUST | Certificates display well on a phone and download as PDF; each has a QR code to the public verification page, which shows only name, certification, dates and status. |
 | MOB-10 | SHOULD | Installable PWA (manifest, icons, service worker). Push notifications are optional and secondary to text and email. |
-| MOB-11 | SHOULD | Student QR self check-in with a short-lived code; the instructor can override. |
+| MOB-11 | LATER | Student QR self check-in with a short-lived code; the instructor can override. |
 | MOB-12 | MUST | Mobile-first screens load in under 2 seconds and respond to taps in under 200ms (Interaction to Next Paint) on a mid-range Android phone over 4G. |
 | MOB-13 | MUST | Phone sign-in without retyping a long password: long-lived sessions on trusted devices plus SSO or a one-time code (WCAG 2.2 SC 3.3.8). |
 | MOB-14 | MUST | Wide tables on phones become stacked cards with 3 to 4 key fields and a tap to open details. |

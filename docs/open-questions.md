@@ -6,7 +6,7 @@ Academies run differently. These questions capture the decisions that change how
 
 Priority: **1** = needed first, **2** = needed before build, **3** = can decide later.
 
-**Pilot academy answers (v0.2):** the first pilot academy answered Q01 to Q62. Where its answer changed the default, the working assumption below now reflects it and is marked *(pilot)*. Other academies may answer differently, which is why these stay settings. Q63 to Q70 have not been answered yet. Follow-up questions raised by the answers are Q71 to Q85 at the end.
+**Pilot academy answers (v0.2):** the first pilot academy answered Q01 to Q62. Where its answer changed the default, the working assumption below now reflects it and is marked *(pilot)*. Other academies may answer differently, which is why these stay settings. Round 2 (Q63 to Q85) answers are marked *(pilot)* too. Follow-up questions raised by the answers are Q71 to Q85 at the end.
 
 ## Goals and scope
 
@@ -129,14 +129,14 @@ Priority: **1** = needed first, **2** = needed before build, **3** = can decide 
 
 | ID | Question | Working assumption | P |
 |---|---|---|---|
-| Q63 | Which tasks do instructors need to do on a phone during or right after class? | Today's schedule, attendance, scores and sign-offs, availability. | 1 |
-| Q64 | What devices do instructors use? Are personal phones allowed in class? Gloves? | Personal phones allowed; gloves come off for data entry. | 2 |
-| Q65 | How reliable is coverage at your training grounds? Must rosters work offline? | Patchy; attendance must work offline. | 1 |
-| Q66 | Who records attendance today, when, and how? | Paper sheets typed in later. | 1 |
-| Q67 | Would students check themselves in with a QR code? | Optional for large classes. | 3 |
-| Q68 | Will students sign in with email or mobile number? | Mostly mobile number. | 2 |
+| Q63 | Which tasks do instructors need to do on a phone during or right after class? | *(pilot)* Check the class calendar and submit or change availability. | 1 |
+| Q64 | What devices do instructors use? Are personal phones allowed in class? Gloves? | *(pilot)* Phones allowed, but not used to record course or student information. | 2 |
+| Q65 | How reliable is coverage at your training grounds? Must rosters work offline? | *(pilot)* Offline attendance not needed. | 1 |
+| Q66 | Who records attendance today, when, and how? | *(pilot)* Paper sheets typed in later by the office. | 1 |
+| Q67 | Would students check themselves in with a QR code? | *(pilot)* Would consider. | 3 |
+| Q68 | Will students sign in with email or mobile number? | *(pilot)* Email; phone viewing is nice to have. | 2 |
 | Q69 | Should messages go by text, email or both? Is there a texting budget? | Text first for students and instructors; email for departments. | 2 |
-| Q70 | What frustrates office staff, instructors and departments most today? | Slow navigation, manual entry, hard-to-get reports. | 1 |
+| Q70 | What frustrates office staff, instructors and departments most today? | *(pilot)* Slow navigation, manual entry, hard-to-get reports, poor phone support. | 1 |
 
 
 ## Follow-up questions (v0.2)
@@ -147,16 +147,16 @@ Raised by the pilot academy's answers. Other academies are welcome to answer the
 |---|---|---|---|
 | Q71 | What does "fully vetted" mean before cut-over: a parallel run, a test period with real classes, sign-off by whom? | 2 to 3 months of parallel running, signed off by academy leadership. | 1 |
 | Q72 | Many legacy departments and instructors are no longer current. Who marks which are, so the rest migrate as inactive? | Staff mark current ones during clean-up. | 2 |
-| Q73 | For department access: who gets it, and can they only view records, or also enroll members and request classes? | View records first; enrolling and requests later. | 1 |
+| Q73 | For department access: who gets it, and can they only view records, or also enroll members and request classes? | *(pilot)* View members' records only. | 1 |
 | Q74 | Can a missed meeting be made up in a later offering that uses a newer version of the course? Is there a time limit? | Yes if the session is the same; no limit unless set per course. | 2 |
 | Q75 | Stipends: who pays, fixed per course or not, and is a report or export needed? What college-credit details are kept? | Fixed per course; monthly report; college and credit hours. | 2 |
 | Q76 | For "cancelled after arrival", do all assigned instructors get half pay, and who records it? | All get 50%; the scheduler records it. | 2 |
-| Q77 | What default start time does each shift have when telling outside agencies? | Configurable per installation. | 2 |
+| Q77 | What default start time does each shift have when telling outside agencies? | Configurable per installation. *(pilot)* AM 0800, PM 1300, NT 1900. | 2 |
 | Q78 | While staff are assigning, what is locked (one month, a date range, everyone)? Can an assigned instructor ask for a change? | Staff lock a date range for everyone; assigned instructors send a change request. | 2 |
 | Q79 | Should approvals to teach a course expire or need renewal? | No by default; optional per course. | 3 |
 | Q80 | Should a credential be required to teach some sessions (for example live-fire training)? | Yes; a session can name a required credential. | 2 |
 | Q81 | Should the system host the public sign-up page (linked from the academy website) or receive submissions from an existing form? Do any classes need a chief's approval? | The system hosts it; chief approval optional per class. | 1 |
-| Q82 | Which number is the unique student ID (state ID, legacy code, or a new number), and who assigns it? | The system assigns one; the state ID is stored separately. | 1 |
-| Q83 | Is cost per session set per course, or agreed per private class? | Agreed per class. | 3 |
+| Q82 | Which number is the unique student ID (state ID, legacy code, or a new number), and who assigns it? | The system assigns one; the state ID is stored separately. *(pilot)* Uses an ID built from name letters and government ID digits; Musterboard keeps that as a legacy ID and generates new ones (REG-08). | 1 |
+| Q83 | Is cost per session set per course, or agreed per private class? | *(pilot)* Staff set it from an editable standard cost per session; session count = classes x instructors per class. | 3 |
 | Q84 | May instructors sign in with a code by text or email and stay signed in on their own phone for 30 to 90 days? | Yes, 60 days; staff roles need MFA. | 1 |
-| Q85 | Should staff time stay on the class calendar and in the payroll export exactly as today? | Yes, for the first release. | 2 |
+| Q85 | Should staff time stay on the class calendar and in the payroll export exactly as today? | *(pilot)* Yes, but only for instructors doing that work, not full-time office staff. | 2 |
